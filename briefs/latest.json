@@ -1,5 +1,5 @@
 {
-  "made_at": "2026-12-22T15:27:09+04:00",
+  "made_at": "2026-12-22T15:38:27+04:00",
   "window_hours": 24,
   "made_by": "a program, no AI",
   "sources": [
@@ -15,9 +15,9 @@
           "discussion": "https://news.ycombinator.com/item?id=50999227",
           "summary": "",
           "when": "2026-12-22T03:34:20+04:00",
-          "number": 2204,
+          "number": 2219,
           "number_is": "points",
-          "second_number": 634,
+          "second_number": 641,
           "second_number_is": "comments",
           "subject_words": []
         },
@@ -28,9 +28,9 @@
           "discussion": "https://news.ycombinator.com/item?id=50995718",
           "summary": "",
           "when": "2026-12-21T23:36:02+04:00",
-          "number": 1193,
+          "number": 1194,
           "number_is": "points",
-          "second_number": 1288,
+          "second_number": 1291,
           "second_number_is": "comments",
           "subject_words": [
             "opus",
@@ -44,7 +44,7 @@
           "discussion": "https://news.ycombinator.com/item?id=50991352",
           "summary": "",
           "when": "2026-12-21T18:47:45+04:00",
-          "number": 896,
+          "number": 897,
           "number_is": "points",
           "second_number": 466,
           "second_number_is": "comments",
@@ -59,9 +59,9 @@
           "discussion": "https://news.ycombinator.com/item?id=50993391",
           "summary": "",
           "when": "2026-12-21T21:05:56+04:00",
-          "number": 846,
+          "number": 849,
           "number_is": "points",
-          "second_number": 233,
+          "second_number": 234,
           "second_number_is": "comments",
           "subject_words": []
         },
@@ -85,7 +85,7 @@
           "discussion": "https://news.ycombinator.com/item?id=50996047",
           "summary": "",
           "when": "2026-12-21T23:52:37+04:00",
-          "number": 779,
+          "number": 781,
           "number_is": "points",
           "second_number": 250,
           "second_number_is": "comments",
@@ -101,9 +101,9 @@
           "discussion": "https://news.ycombinator.com/item?id=51000839",
           "summary": "",
           "when": "2026-12-22T06:18:16+04:00",
-          "number": 751,
+          "number": 755,
           "number_is": "points",
-          "second_number": 330,
+          "second_number": 335,
           "second_number_is": "comments",
           "subject_words": [
             "anthropic"
@@ -116,9 +116,9 @@
           "discussion": "https://news.ycombinator.com/item?id=51002442",
           "summary": "",
           "when": "2026-12-22T10:05:14+04:00",
-          "number": 722,
+          "number": 739,
           "number_is": "points",
-          "second_number": 185,
+          "second_number": 188,
           "second_number_is": "comments",
           "subject_words": [
             "claude"
@@ -131,9 +131,9 @@
           "discussion": "https://news.ycombinator.com/item?id=51000756",
           "summary": "",
           "when": "2026-12-22T06:10:43+04:00",
-          "number": 650,
+          "number": 653,
           "number_is": "points",
-          "second_number": 128,
+          "second_number": 129,
           "second_number_is": "comments",
           "subject_words": []
         },
@@ -160,7 +160,7 @@
           "discussion": "https://news.ycombinator.com/item?id=50990681",
           "summary": "",
           "when": "2026-12-21T17:58:01+04:00",
-          "number": 625,
+          "number": 626,
           "number_is": "points",
           "second_number": 412,
           "second_number_is": "comments",
@@ -175,7 +175,7 @@
           "discussion": "https://news.ycombinator.com/item?id=50999499",
           "summary": "",
           "when": "2026-12-22T03:59:00+04:00",
-          "number": 595,
+          "number": 606,
           "number_is": "points",
           "second_number": 112,
           "second_number_is": "comments",
@@ -190,9 +190,9 @@
           "discussion": "https://news.ycombinator.com/item?id=51000903",
           "summary": "",
           "when": "2026-12-22T06:25:42+04:00",
-          "number": 508,
+          "number": 517,
           "number_is": "points",
-          "second_number": 79,
+          "second_number": 81,
           "second_number_is": "comments",
           "subject_words": [
             "opus",
@@ -206,7 +206,7 @@
           "discussion": "https://news.ycombinator.com/item?id=50999634",
           "summary": "",
           "when": "2026-12-22T04:09:39+04:00",
-          "number": 494,
+          "number": 499,
           "number_is": "points",
           "second_number": 79,
           "second_number_is": "comments",
@@ -224,9 +224,9 @@
           "discussion": "https://news.ycombinator.com/item?id=50994007",
           "summary": "",
           "when": "2026-12-21T21:48:14+04:00",
-          "number": 490,
+          "number": 495,
           "number_is": "points",
-          "second_number": 162,
+          "second_number": 163,
           "second_number_is": "comments",
           "subject_words": [
             "antigravity"
@@ -239,7 +239,7 @@
           "discussion": "https://news.ycombinator.com/item?id=50989599",
           "summary": "",
           "when": "2026-12-21T16:23:01+04:00",
-          "number": 486,
+          "number": 487,
           "number_is": "points",
           "second_number": 175,
           "second_number_is": "comments",
@@ -252,9 +252,9 @@
           "discussion": "https://news.ycombinator.com/item?id=51002983",
           "summary": "",
           "when": "2026-12-22T11:34:38+04:00",
-          "number": 440,
+          "number": 454,
           "number_is": "points",
-          "second_number": 104,
+          "second_number": 111,
           "second_number_is": "comments",
           "subject_words": [
             "anthropic"
@@ -267,9 +267,9 @@
           "discussion": "https://news.ycombinator.com/item?id=51002896",
           "summary": "",
           "when": "2026-12-22T11:21:28+04:00",
-          "number": 421,
+          "number": 430,
           "number_is": "points",
-          "second_number": 213,
+          "second_number": 219,
           "second_number_is": "comments",
           "subject_words": [
             "claude",
@@ -326,7 +326,7 @@
           "discussion": "https://news.ycombinator.com/item?id=50992330",
           "summary": "",
           "when": "2026-12-21T19:50:02+04:00",
-          "number": 316,
+          "number": 318,
           "number_is": "points",
           "second_number": 95,
           "second_number_is": "comments",
@@ -361,6 +361,19 @@
           "subject_words": []
         },
         {
+          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "who": "pif",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "discussion": "https://news.ycombinator.com/item?id=51004044",
+          "summary": "",
+          "when": "2026-12-22T13:36:14+04:00",
+          "number": 271,
+          "number_is": "points",
+          "second_number": 110,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
           "title": "Starship Flight 16",
           "who": "runningmike",
           "url": "https://www.spacex.com/launches/starship-flight-16",
@@ -380,7 +393,7 @@
           "discussion": "https://news.ycombinator.com/item?id=51001448",
           "summary": "",
           "when": "2026-12-22T07:33:41+04:00",
-          "number": 251,
+          "number": 252,
           "number_is": "points",
           "second_number": 70,
           "second_number_is": "comments",
@@ -389,15 +402,28 @@
           ]
         },
         {
-          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-          "who": "pif",
-          "url": "https://news.ycombinator.com/item?id=51004044",
-          "discussion": "https://news.ycombinator.com/item?id=51004044",
+          "title": "Git 2.98",
+          "who": "ndr",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "discussion": "https://news.ycombinator.com/item?id=50994523",
           "summary": "",
-          "when": "2026-12-22T13:36:14+04:00",
-          "number": 250,
+          "when": "2026-12-21T22:24:44+04:00",
+          "number": 243,
           "number_is": "points",
-          "second_number": 97,
+          "second_number": 86,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+          "who": "latein",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+          "discussion": "https://news.ycombinator.com/item?id=50998128",
+          "summary": "",
+          "when": "2026-12-22T02:00:36+04:00",
+          "number": 243,
+          "number_is": "points",
+          "second_number": 83,
           "second_number_is": "comments",
           "subject_words": []
         },
@@ -415,39 +441,13 @@
           "subject_words": []
         },
         {
-          "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-          "who": "latein",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-          "discussion": "https://news.ycombinator.com/item?id=50998128",
-          "summary": "",
-          "when": "2026-12-22T02:00:36+04:00",
-          "number": 241,
-          "number_is": "points",
-          "second_number": 82,
-          "second_number_is": "comments",
-          "subject_words": []
-        },
-        {
-          "title": "Git 2.98",
-          "who": "ndr",
-          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-          "discussion": "https://news.ycombinator.com/item?id=50994523",
-          "summary": "",
-          "when": "2026-12-21T22:24:44+04:00",
-          "number": 239,
-          "number_is": "points",
-          "second_number": 85,
-          "second_number_is": "comments",
-          "subject_words": []
-        },
-        {
           "title": "A protein-folding expert would like a word with mathematicians",
           "who": "ourmandave",
           "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
           "discussion": "https://news.ycombinator.com/item?id=50991112",
           "summary": "",
           "when": "2026-12-21T18:31:34+04:00",
-          "number": 237,
+          "number": 238,
           "number_is": "points",
           "second_number": 159,
           "second_number_is": "comments",
@@ -473,7 +473,7 @@
           "discussion": "https://news.ycombinator.com/item?id=50999318",
           "summary": "",
           "when": "2026-12-22T03:42:42+04:00",
-          "number": 223,
+          "number": 226,
           "number_is": "points",
           "second_number": 49,
           "second_number_is": "comments",
@@ -506,6 +506,19 @@
           "subject_words": []
         },
         {
+          "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+          "who": "mesmertech",
+          "url": "https://mesmer.tools/free-tools/tts-generator",
+          "discussion": "https://news.ycombinator.com/item?id=51000025",
+          "summary": "",
+          "when": "2026-12-22T04:48:53+04:00",
+          "number": 176,
+          "number_is": "points",
+          "second_number": 38,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
           "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
           "who": "mudkipdev",
           "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
@@ -532,19 +545,6 @@
           "number": 174,
           "number_is": "points",
           "second_number": 99,
-          "second_number_is": "comments",
-          "subject_words": []
-        },
-        {
-          "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-          "who": "mesmertech",
-          "url": "https://mesmer.tools/free-tools/tts-generator",
-          "discussion": "https://news.ycombinator.com/item?id=51000025",
-          "summary": "",
-          "when": "2026-12-22T04:48:53+04:00",
-          "number": 174,
-          "number_is": "points",
-          "second_number": 37,
           "second_number_is": "comments",
           "subject_words": []
         },
@@ -594,7 +594,7 @@
           "discussion": "https://news.ycombinator.com/item?id=51002999",
           "summary": "",
           "when": "2026-12-22T11:36:41+04:00",
-          "number": 117,
+          "number": 120,
           "number_is": "points",
           "second_number": 99,
           "second_number_is": "comments",
@@ -616,7 +616,7 @@
           "when": null,
           "number": 3282,
           "number_is": "stars gained today",
-          "second_number": 7108,
+          "second_number": 7125,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent"
@@ -631,7 +631,7 @@
           "when": null,
           "number": 2300,
           "number_is": "stars gained today",
-          "second_number": 7626,
+          "second_number": 7642,
           "second_number_is": "stars in all",
           "subject_words": []
         },
@@ -644,7 +644,7 @@
           "when": null,
           "number": 1932,
           "number_is": "stars gained today",
-          "second_number": 9777,
+          "second_number": 9786,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent",
@@ -660,7 +660,7 @@
           "when": null,
           "number": 1088,
           "number_is": "stars gained today",
-          "second_number": 4568,
+          "second_number": 4579,
           "second_number_is": "stars in all",
           "subject_words": [
             "harness"
@@ -675,7 +675,7 @@
           "when": null,
           "number": 1024,
           "number_is": "stars gained today",
-          "second_number": 12228,
+          "second_number": 12234,
           "second_number_is": "stars in all",
           "subject_words": [
             "llm"
@@ -690,7 +690,7 @@
           "when": null,
           "number": 941,
           "number_is": "stars gained today",
-          "second_number": 31948,
+          "second_number": 31955,
           "second_number_is": "stars in all",
           "subject_words": []
         },
@@ -703,7 +703,7 @@
           "when": null,
           "number": 918,
           "number_is": "stars gained today",
-          "second_number": 12839,
+          "second_number": 12845,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent",
@@ -723,7 +723,7 @@
           "when": null,
           "number": 829,
           "number_is": "stars gained today",
-          "second_number": 42069,
+          "second_number": 42076,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent"
@@ -738,7 +738,7 @@
           "when": null,
           "number": 826,
           "number_is": "stars gained today",
-          "second_number": 53959,
+          "second_number": 53963,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent",
@@ -760,7 +760,7 @@
           "when": null,
           "number": 803,
           "number_is": "stars gained today",
-          "second_number": 12905,
+          "second_number": 12910,
           "second_number_is": "stars in all",
           "subject_words": []
         },
@@ -773,7 +773,7 @@
           "when": null,
           "number": 568,
           "number_is": "stars gained today",
-          "second_number": 11889,
+          "second_number": 11891,
           "second_number_is": "stars in all",
           "subject_words": []
         },
@@ -786,7 +786,7 @@
           "when": null,
           "number": 415,
           "number_is": "stars gained today",
-          "second_number": 166684,
+          "second_number": 166694,
           "second_number_is": "stars in all",
           "subject_words": []
         },
@@ -799,7 +799,7 @@
           "when": null,
           "number": 412,
           "number_is": "stars gained today",
-          "second_number": 100298,
+          "second_number": 100301,
           "second_number_is": "stars in all",
           "subject_words": []
         },
@@ -812,7 +812,7 @@
           "when": null,
           "number": 341,
           "number_is": "stars gained today",
-          "second_number": 6918,
+          "second_number": 6931,
           "second_number_is": "stars in all",
           "subject_words": [
             "claude",
@@ -831,7 +831,7 @@
           "when": null,
           "number": 336,
           "number_is": "stars gained today",
-          "second_number": 23604,
+          "second_number": 23607,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent",
@@ -849,7 +849,7 @@
           "when": null,
           "number": 310,
           "number_is": "stars gained today",
-          "second_number": 128268,
+          "second_number": 128276,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent",
@@ -866,7 +866,7 @@
           "when": null,
           "number": 110,
           "number_is": "stars gained today",
-          "second_number": 7208,
+          "second_number": 7215,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent"
@@ -881,7 +881,7 @@
           "when": null,
           "number": 109,
           "number_is": "stars gained today",
-          "second_number": 26526,
+          "second_number": 26527,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent"
@@ -896,7 +896,7 @@
           "when": null,
           "number": 55,
           "number_is": "stars gained today",
-          "second_number": 59801,
+          "second_number": 59805,
           "second_number_is": "stars in all",
           "subject_words": [
             "agent",
@@ -914,7 +914,7 @@
           "when": null,
           "number": 32,
           "number_is": "stars gained today",
-          "second_number": 84638,
+          "second_number": 84641,
           "second_number_is": "stars in all",
           "subject_words": []
         },
@@ -971,7 +971,7 @@
           "discussion": "",
           "summary": "Lightweight web browser for Windows 10 and 11, written in Rust. Under 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
           "when": "2026-12-21T15:48:14+04:00",
-          "number": 270,
+          "number": 272,
           "number_is": "stars",
           "second_number": 0,
           "second_number_is": "",
@@ -984,7 +984,7 @@
           "discussion": "",
           "summary": "Local-first iOS dashboard for Oura Ring 4 over Bluetooth",
           "when": "2026-12-22T01:01:46+04:00",
-          "number": 265,
+          "number": 267,
           "number_is": "stars",
           "second_number": 0,
           "second_number_is": "",
@@ -1056,6 +1056,32 @@
           "subject_words": []
         },
         {
+          "title": "mjie159357-svg/FormFoundry",
+          "who": "mjie159357-svg",
+          "url": "https://github.com/mjie159357-svg/FormFoundry",
+          "discussion": "",
+          "summary": "FormFoundry 形造台：把一句产品需求变成 12 套可编辑、可导出的三维方案，本地运行的三维设计提案工作台。",
+          "when": "2026-12-22T11:13:47+04:00",
+          "number": 97,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "joshpuckett/papero-engine",
+          "who": "joshpuckett",
+          "url": "https://github.com/joshpuckett/papero-engine",
+          "discussion": "",
+          "summary": "Papero’s browser-based scan restoration engine. Straighten pages, correct perspective, soften shadows and match margins in TypeScript.",
+          "when": "2026-12-21T17:39:55+04:00",
+          "number": 92,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
           "title": "Hogwart-Legacy-Hck/.github",
           "who": "Hogwart-Legacy-Hck",
           "url": "https://github.com/Hogwart-Legacy-Hck/.github",
@@ -1069,39 +1095,13 @@
           "subject_words": []
         },
         {
-          "title": "joshpuckett/papero-engine",
-          "who": "joshpuckett",
-          "url": "https://github.com/joshpuckett/papero-engine",
-          "discussion": "",
-          "summary": "Papero’s browser-based scan restoration engine. Straighten pages, correct perspective, soften shadows and match margins in TypeScript.",
-          "when": "2026-12-21T17:39:55+04:00",
-          "number": 91,
-          "number_is": "stars",
-          "second_number": 0,
-          "second_number_is": "",
-          "subject_words": []
-        },
-        {
           "title": "OpenSourceAds/developer-spotlight",
           "who": "OpenSourceAds",
           "url": "https://github.com/OpenSourceAds/developer-spotlight",
           "discussion": "",
           "summary": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
           "when": "2026-12-21T20:13:41+04:00",
-          "number": 90,
-          "number_is": "stars",
-          "second_number": 0,
-          "second_number_is": "",
-          "subject_words": []
-        },
-        {
-          "title": "mjie159357-svg/FormFoundry",
-          "who": "mjie159357-svg",
-          "url": "https://github.com/mjie159357-svg/FormFoundry",
-          "discussion": "",
-          "summary": "FormFoundry 形造台：把一句产品需求变成 12 套可编辑、可导出的三维方案，本地运行的三维设计提案工作台。",
-          "when": "2026-12-22T11:13:47+04:00",
-          "number": 90,
+          "number": 91,
           "number_is": "stars",
           "second_number": 0,
           "second_number_is": "",
@@ -1142,7 +1142,7 @@
           "discussion": "",
           "summary": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, coding agents, phone and free cloud GPUs, with setup for every device.",
           "when": "2026-12-21T19:03:22+04:00",
-          "number": 73,
+          "number": 74,
           "number_is": "stars",
           "second_number": 0,
           "second_number_is": "",
@@ -1161,7 +1161,7 @@
           "discussion": "",
           "summary": "Gemini-chan Elements — Carbon, Neon & Helium animated UI theme trilogy for Google Antigravity",
           "when": "2026-12-21T19:50:19+04:00",
-          "number": 71,
+          "number": 72,
           "number_is": "stars",
           "second_number": 0,
           "second_number_is": "",
@@ -1177,7 +1177,7 @@
           "discussion": "",
           "summary": "Moon Animator 2 is a popular Roblox Studio animation plugin featuring a timeline editor, keyframe easing, camera rigging, and multi-character support. Game developers and machinima creators use it to craft cutscenes, complex character movements, and smooth cinematic sequences inside Roblox.",
           "when": "2026-12-21T16:33:48+04:00",
-          "number": 66,
+          "number": 67,
           "number_is": "stars",
           "second_number": 0,
           "second_number_is": "",
@@ -1190,7 +1190,20 @@
           "discussion": "",
           "summary": "Lightweight, clean-room, low-latency audio streaming from Windows PC to Android or any browser — written in Rust.",
           "when": "2026-12-21T20:06:09+04:00",
-          "number": 64,
+          "number": 65,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "next-wong/FamiLite",
+          "who": "next-wong",
+          "url": "https://github.com/next-wong/FamiLite",
+          "discussion": "",
+          "summary": "?? ESP32-S3 ???????(NES/Famicom)?????,6502 CPU / PPU / APU / Mapper ??????",
+          "when": "2026-12-21T21:04:22+04:00",
+          "number": 62,
           "number_is": "stars",
           "second_number": 0,
           "second_number_is": "",
@@ -1210,19 +1223,6 @@
           "subject_words": [
             "mcp"
           ]
-        },
-        {
-          "title": "next-wong/FamiLite",
-          "who": "next-wong",
-          "url": "https://github.com/next-wong/FamiLite",
-          "discussion": "",
-          "summary": "?? ESP32-S3 ???????(NES/Famicom)?????,6502 CPU / PPU / APU / Mapper ??????",
-          "when": "2026-12-21T21:04:22+04:00",
-          "number": 58,
-          "number_is": "stars",
-          "second_number": 0,
-          "second_number_is": "",
-          "subject_words": []
         },
         {
           "title": "pingdotgg/ts-rattle",
@@ -1269,6 +1269,19 @@
           "subject_words": []
         },
         {
+          "title": "onmegsuisami/brouter-offline-navigation",
+          "who": "onmegsuisami",
+          "url": "https://github.com/onmegsuisami/brouter-offline-navigation",
+          "discussion": "",
+          "summary": "BRouter Offline Navigation is a configurable offline routing engine for Android and desktop that calculates bike, hike, and car routes using OpenStreetMap data and elevation profiles. Cyclists, hikers, and outdoor travelers pair it with apps like OsmAnd or Locus Map to plan custom, network-free routes with fine-grained profile rules.",
+          "when": "2026-12-21T20:27:35+04:00",
+          "number": 51,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
           "title": "GenesysBrainLLD/brain_core",
           "who": "GenesysBrainLLD",
           "url": "https://github.com/GenesysBrainLLD/brain_core",
@@ -1295,26 +1308,13 @@
           "second_number": 0,
           "second_number_is": "",
           "subject_words": []
-        },
-        {
-          "title": "onmegsuisami/brouter-offline-navigation",
-          "who": "onmegsuisami",
-          "url": "https://github.com/onmegsuisami/brouter-offline-navigation",
-          "discussion": "",
-          "summary": "BRouter Offline Navigation is a configurable offline routing engine for Android and desktop that calculates bike, hike, and car routes using OpenStreetMap data and elevation profiles. Cyclists, hikers, and outdoor travelers pair it with apps like OsmAnd or Locus Map to plan custom, network-free routes with fine-grained profile rules.",
-          "when": "2026-12-21T20:27:35+04:00",
-          "number": 50,
-          "number_is": "stars",
-          "second_number": 0,
-          "second_number_is": "",
-          "subject_words": []
         }
       ]
     },
     {
       "source": "arxiv",
       "reachable": true,
-      "status": "reachable. The newest 400 papers of the sections cs.AI, cs.SE, cs.CL, cs.MA were read; 167 were submitted inside the window; 88 have a subject word. arXiv has no likes or votes: the order is the count of subject words (3 for each in the title, 1 for each in the abstract), not popularity.",
+      "status": "reachable. The newest 400 papers of the sections cs.AI, cs.SE, cs.CL, cs.MA were read; 165 were submitted inside the window; 88 have a subject word. arXiv has no likes or votes: the order is the count of subject words (3 for each in the title, 1 for each in the abstract), not popularity.",
       "items": [
         {
           "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
