@@ -1,0 +1,32 @@
+# The subject of the scan: AI agents and AI coding tools.
+# One word or phrase per line. A line that starts with # is a note.
+# A title "matches" when it contains at least one of these as a whole word. Capital letters do not matter.
+agent
+agents
+agentic
+multi-agent
+coding
+codegen
+claude
+claude code
+codex
+copilot
+cursor
+opencode
+antigravity
+llm
+llms
+gpt
+mcp
+opus
+sonnet
+fable
+gemini
+grok
+openai
+anthropic
+deepmind
+harness
+swe-bench
+prompt injection
+vibe coding

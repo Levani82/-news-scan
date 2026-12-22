@@ -1,0 +1,39 @@
+# The morning timetable. GitHub's own computers run the scan every day, also when your PC is off.
+name: News scan
+
+on:
+  schedule:
+    # GitHub counts in world time (UTC). 03:47 UTC is 07:47 in Tbilisi.
+    # An odd minute on purpose: at full hours GitHub's timetable is crowded and runs start late.
+    - cron: "47 3 * * *"
+  workflow_dispatch:      # adds the button "Run workflow", to start a scan by hand
+
+permissions:
+  contents: write         # the run may save the new brief into this repository, and nothing else
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "9.0.x"
+
+      - name: Tests first. A scan that fails its own tests writes nothing.
+        run: dotnet test NewsScan.Tests
+
+      - name: Scan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # GitHub hands this to every run by itself; it lets the search door answer more often
+        run: dotnet run --project NewsScan -- --out briefs
+
+      - name: Save the brief
+        run: |
+          git config user.name "news-scan"
+          git config user.email "news-scan@users.noreply.github.com"
+          git add briefs
+          git commit -m "Brief of $(TZ=Asia/Tbilisi date +%F)" || echo "nothing new to save"
+          git push

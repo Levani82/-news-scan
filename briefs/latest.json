@@ -1,0 +1,2011 @@
+{
+  "made_at": "2026-12-22T15:27:09+04:00",
+  "window_hours": 24,
+  "made_by": "a program, no AI",
+  "sources": [
+    {
+      "source": "hackernews",
+      "reachable": true,
+      "status": "reachable. Filtered by date and by points on the service itself: 42 stories with at least 100 points, all of them read; 18 have a subject word in the title.",
+      "items": [
+        {
+          "title": "\"I can't give you that tokenizer\"",
+          "who": "ubutler",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "discussion": "https://news.ycombinator.com/item?id=50999227",
+          "summary": "",
+          "when": "2026-12-22T03:34:20+04:00",
+          "number": 2204,
+          "number_is": "points",
+          "second_number": 634,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "who": "_hmj",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "discussion": "https://news.ycombinator.com/item?id=50995718",
+          "summary": "",
+          "when": "2026-12-21T23:36:02+04:00",
+          "number": 1193,
+          "number_is": "points",
+          "second_number": 1288,
+          "second_number_is": "comments",
+          "subject_words": [
+            "opus",
+            "sonnet"
+          ]
+        },
+        {
+          "title": "I hope Anthropic don’t bring an end to our luck",
+          "who": "ISNIT",
+          "url": "https://simmsreeve.com/blog/lucky/",
+          "discussion": "https://news.ycombinator.com/item?id=50991352",
+          "summary": "",
+          "when": "2026-12-21T18:47:45+04:00",
+          "number": 896,
+          "number_is": "points",
+          "second_number": 466,
+          "second_number_is": "comments",
+          "subject_words": [
+            "anthropic"
+          ]
+        },
+        {
+          "title": "Pi Roam",
+          "who": "warthog",
+          "url": "https://pi.dev/roam",
+          "discussion": "https://news.ycombinator.com/item?id=50993391",
+          "summary": "",
+          "when": "2026-12-21T21:05:56+04:00",
+          "number": 846,
+          "number_is": "points",
+          "second_number": 233,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Don't cancel your subscriptions, open-source your traces",
+          "who": "davidyli",
+          "url": "https://www.jonat.li/writing/share-your-traces",
+          "discussion": "https://news.ycombinator.com/item?id=50997088",
+          "summary": "",
+          "when": "2026-12-22T00:45:25+04:00",
+          "number": 801,
+          "number_is": "points",
+          "second_number": 5,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "who": "MonLiH",
+          "url": "https://commontraces.org/",
+          "discussion": "https://news.ycombinator.com/item?id=50996047",
+          "summary": "",
+          "when": "2026-12-21T23:52:37+04:00",
+          "number": 779,
+          "number_is": "points",
+          "second_number": 250,
+          "second_number_is": "comments",
+          "subject_words": [
+            "agent",
+            "llm"
+          ]
+        },
+        {
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "who": "0xbadcafebee",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "discussion": "https://news.ycombinator.com/item?id=51000839",
+          "summary": "",
+          "when": "2026-12-22T06:18:16+04:00",
+          "number": 751,
+          "number_is": "points",
+          "second_number": 330,
+          "second_number_is": "comments",
+          "subject_words": [
+            "anthropic"
+          ]
+        },
+        {
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "who": "hoodied",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "discussion": "https://news.ycombinator.com/item?id=51002442",
+          "summary": "",
+          "when": "2026-12-22T10:05:14+04:00",
+          "number": 722,
+          "number_is": "points",
+          "second_number": 185,
+          "second_number_is": "comments",
+          "subject_words": [
+            "claude"
+          ]
+        },
+        {
+          "title": "Kimi K3.2 Flash",
+          "who": "tocariimaa",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "discussion": "https://news.ycombinator.com/item?id=51000756",
+          "summary": "",
+          "when": "2026-12-22T06:10:43+04:00",
+          "number": 650,
+          "number_is": "points",
+          "second_number": 128,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+          "who": "seizethecheese",
+          "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+          "discussion": "https://news.ycombinator.com/item?id=50994244",
+          "summary": "",
+          "when": "2026-12-21T22:04:34+04:00",
+          "number": 645,
+          "number_is": "points",
+          "second_number": 339,
+          "second_number_is": "comments",
+          "subject_words": [
+            "opus",
+            "fable"
+          ]
+        },
+        {
+          "title": "OpenAI Voyager",
+          "who": "thm",
+          "url": "https://openai.com/index/voyager/",
+          "discussion": "https://news.ycombinator.com/item?id=50990681",
+          "summary": "",
+          "when": "2026-12-21T17:58:01+04:00",
+          "number": 625,
+          "number_is": "points",
+          "second_number": 412,
+          "second_number_is": "comments",
+          "subject_words": [
+            "openai"
+          ]
+        },
+        {
+          "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+          "who": "yearoftherabbit",
+          "url": "https://twitter.com/littmath/status/2135122318204526837",
+          "discussion": "https://news.ycombinator.com/item?id=50999499",
+          "summary": "",
+          "when": "2026-12-22T03:59:00+04:00",
+          "number": 595,
+          "number_is": "points",
+          "second_number": 112,
+          "second_number_is": "comments",
+          "subject_words": [
+            "opus"
+          ]
+        },
+        {
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "who": "epsteingpt",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "discussion": "https://news.ycombinator.com/item?id=51000903",
+          "summary": "",
+          "when": "2026-12-22T06:25:42+04:00",
+          "number": 508,
+          "number_is": "points",
+          "second_number": 79,
+          "second_number_is": "comments",
+          "subject_words": [
+            "opus",
+            "anthropic"
+          ]
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "who": "acossta",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "discussion": "https://news.ycombinator.com/item?id=50999634",
+          "summary": "",
+          "when": "2026-12-22T04:09:39+04:00",
+          "number": 494,
+          "number_is": "points",
+          "second_number": 79,
+          "second_number_is": "comments",
+          "subject_words": [
+            "claude",
+            "opus",
+            "sonnet",
+            "anthropic"
+          ]
+        },
+        {
+          "title": "Google Antigravity on Android and iOS",
+          "who": "xnx",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "discussion": "https://news.ycombinator.com/item?id=50994007",
+          "summary": "",
+          "when": "2026-12-21T21:48:14+04:00",
+          "number": 490,
+          "number_is": "points",
+          "second_number": 162,
+          "second_number_is": "comments",
+          "subject_words": [
+            "antigravity"
+          ]
+        },
+        {
+          "title": "Meta Spies on Muse Conversations",
+          "who": "ndr",
+          "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+          "discussion": "https://news.ycombinator.com/item?id=50989599",
+          "summary": "",
+          "when": "2026-12-21T16:23:01+04:00",
+          "number": 486,
+          "number_is": "points",
+          "second_number": 175,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "I'm canceling my Anthropic Max subscription",
+          "who": "Can_K",
+          "url": "https://news.ycombinator.com/item?id=51002983",
+          "discussion": "https://news.ycombinator.com/item?id=51002983",
+          "summary": "",
+          "when": "2026-12-22T11:34:38+04:00",
+          "number": 440,
+          "number_is": "points",
+          "second_number": 104,
+          "second_number_is": "comments",
+          "subject_words": [
+            "anthropic"
+          ]
+        },
+        {
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "who": "fnoef",
+          "url": "https://news.ycombinator.com/item?id=51002896",
+          "discussion": "https://news.ycombinator.com/item?id=51002896",
+          "summary": "",
+          "when": "2026-12-22T11:21:28+04:00",
+          "number": 421,
+          "number_is": "points",
+          "second_number": 213,
+          "second_number_is": "comments",
+          "subject_words": [
+            "claude",
+            "claude code"
+          ]
+        },
+        {
+          "title": "Claude sabotaged latest Strata release?",
+          "who": "bens74",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+          "discussion": "https://news.ycombinator.com/item?id=50994725",
+          "summary": "",
+          "when": "2026-12-21T22:40:23+04:00",
+          "number": 404,
+          "number_is": "points",
+          "second_number": 92,
+          "second_number_is": "comments",
+          "subject_words": [
+            "claude"
+          ]
+        },
+        {
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "who": "frostbyte7",
+          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "discussion": "https://news.ycombinator.com/item?id=50989948",
+          "summary": "",
+          "when": "2026-12-21T16:54:46+04:00",
+          "number": 361,
+          "number_is": "points",
+          "second_number": 133,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "who": "chaos_emergent",
+          "url": "https://openai.com/index/gpt-ada-physics/",
+          "discussion": "https://news.ycombinator.com/item?id=50990663",
+          "summary": "",
+          "when": "2026-12-21T17:56:21+04:00",
+          "number": 357,
+          "number_is": "points",
+          "second_number": 167,
+          "second_number_is": "comments",
+          "subject_words": [
+            "gpt"
+          ]
+        },
+        {
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "who": "acossta",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "discussion": "https://news.ycombinator.com/item?id=50992330",
+          "summary": "",
+          "when": "2026-12-21T19:50:02+04:00",
+          "number": 316,
+          "number_is": "points",
+          "second_number": 95,
+          "second_number_is": "comments",
+          "subject_words": [
+            "agent"
+          ]
+        },
+        {
+          "title": "Darktable 5.8",
+          "who": "xiaoyu2006",
+          "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+          "discussion": "https://news.ycombinator.com/item?id=50991037",
+          "summary": "",
+          "when": "2026-12-21T18:25:54+04:00",
+          "number": 311,
+          "number_is": "points",
+          "second_number": 79,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Ask HN: So, where is all the improvement?",
+          "who": "d--b",
+          "url": "https://news.ycombinator.com/item?id=50993690",
+          "discussion": "https://news.ycombinator.com/item?id=50993690",
+          "summary": "",
+          "when": "2026-12-21T21:27:26+04:00",
+          "number": 308,
+          "number_is": "points",
+          "second_number": 394,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Starship Flight 16",
+          "who": "runningmike",
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "discussion": "https://news.ycombinator.com/item?id=50997451",
+          "summary": "",
+          "when": "2026-12-22T01:10:34+04:00",
+          "number": 253,
+          "number_is": "points",
+          "second_number": 119,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Sitting Congress members have ties to Anthropic",
+          "who": "Lockal",
+          "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+          "discussion": "https://news.ycombinator.com/item?id=51001448",
+          "summary": "",
+          "when": "2026-12-22T07:33:41+04:00",
+          "number": 251,
+          "number_is": "points",
+          "second_number": 70,
+          "second_number_is": "comments",
+          "subject_words": [
+            "anthropic"
+          ]
+        },
+        {
+          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "who": "pif",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "discussion": "https://news.ycombinator.com/item?id=51004044",
+          "summary": "",
+          "when": "2026-12-22T13:36:14+04:00",
+          "number": 250,
+          "number_is": "points",
+          "second_number": 97,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "I am not afraid for the future of mathematics",
+          "who": "fcse",
+          "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+          "discussion": "https://news.ycombinator.com/item?id=50989626",
+          "summary": "",
+          "when": "2026-12-21T16:25:03+04:00",
+          "number": 242,
+          "number_is": "points",
+          "second_number": 174,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+          "who": "latein",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+          "discussion": "https://news.ycombinator.com/item?id=50998128",
+          "summary": "",
+          "when": "2026-12-22T02:00:36+04:00",
+          "number": 241,
+          "number_is": "points",
+          "second_number": 82,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Git 2.98",
+          "who": "ndr",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "discussion": "https://news.ycombinator.com/item?id=50994523",
+          "summary": "",
+          "when": "2026-12-21T22:24:44+04:00",
+          "number": 239,
+          "number_is": "points",
+          "second_number": 85,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "A protein-folding expert would like a word with mathematicians",
+          "who": "ourmandave",
+          "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+          "discussion": "https://news.ycombinator.com/item?id=50991112",
+          "summary": "",
+          "when": "2026-12-21T18:31:34+04:00",
+          "number": 237,
+          "number_is": "points",
+          "second_number": 159,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "The Anti-Singularity",
+          "who": "jjgreen",
+          "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+          "discussion": "https://news.ycombinator.com/item?id=50991498",
+          "summary": "",
+          "when": "2026-12-21T18:56:45+04:00",
+          "number": 230,
+          "number_is": "points",
+          "second_number": 106,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Apple Container (2025)",
+          "who": "based2",
+          "url": "https://github.com/apple/container",
+          "discussion": "https://news.ycombinator.com/item?id=50999318",
+          "summary": "",
+          "when": "2026-12-22T03:42:42+04:00",
+          "number": 223,
+          "number_is": "points",
+          "second_number": 49,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Portugal's largest bank shuts website and app after cyberattack",
+          "who": "pranshuchittora",
+          "url": "https://www.cgd.pt/",
+          "discussion": "https://news.ycombinator.com/item?id=50997270",
+          "summary": "",
+          "when": "2026-12-22T00:57:27+04:00",
+          "number": 220,
+          "number_is": "points",
+          "second_number": 117,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+          "who": "antimora",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+          "discussion": "https://news.ycombinator.com/item?id=50995231",
+          "summary": "",
+          "when": "2026-12-21T23:10:16+04:00",
+          "number": 178,
+          "number_is": "points",
+          "second_number": 113,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+          "who": "mudkipdev",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+          "discussion": "https://news.ycombinator.com/item?id=50995436",
+          "summary": "",
+          "when": "2026-12-21T23:20:53+04:00",
+          "number": 176,
+          "number_is": "points",
+          "second_number": 1,
+          "second_number_is": "comments",
+          "subject_words": [
+            "claude",
+            "opus",
+            "sonnet"
+          ]
+        },
+        {
+          "title": "macOS Golden Gate 27.3.1 Released",
+          "who": "screenact-app",
+          "url": "https://support.apple.com/en-us/150285",
+          "discussion": "https://news.ycombinator.com/item?id=50997263",
+          "summary": "",
+          "when": "2026-12-22T00:56:46+04:00",
+          "number": 174,
+          "number_is": "points",
+          "second_number": 99,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+          "who": "mesmertech",
+          "url": "https://mesmer.tools/free-tools/tts-generator",
+          "discussion": "https://news.ycombinator.com/item?id=51000025",
+          "summary": "",
+          "when": "2026-12-22T04:48:53+04:00",
+          "number": 174,
+          "number_is": "points",
+          "second_number": 37,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "GNM – Google's new open-source 3D digital human head engine",
+          "who": "unitpriceindex",
+          "url": "https://google.github.io/GNM/",
+          "discussion": "https://news.ycombinator.com/item?id=50997015",
+          "summary": "",
+          "when": "2026-12-22T00:41:55+04:00",
+          "number": 151,
+          "number_is": "points",
+          "second_number": 21,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+          "who": "lnyan",
+          "url": "https://actionmeshv2.rsabathier.com/",
+          "discussion": "https://news.ycombinator.com/item?id=50989370",
+          "summary": "",
+          "when": "2026-12-21T16:01:44+04:00",
+          "number": 145,
+          "number_is": "points",
+          "second_number": 28,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+          "who": "benbreen",
+          "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+          "discussion": "https://news.ycombinator.com/item?id=50994499",
+          "summary": "",
+          "when": "2026-12-21T22:23:27+04:00",
+          "number": 144,
+          "number_is": "points",
+          "second_number": 60,
+          "second_number_is": "comments",
+          "subject_words": []
+        },
+        {
+          "title": "ASML Statement on Match Act",
+          "who": "felipevb",
+          "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+          "discussion": "https://news.ycombinator.com/item?id=51002999",
+          "summary": "",
+          "when": "2026-12-22T11:36:41+04:00",
+          "number": 117,
+          "number_is": "points",
+          "second_number": 99,
+          "second_number_is": "comments",
+          "subject_words": []
+        }
+      ]
+    },
+    {
+      "source": "github-trending",
+      "reachable": true,
+      "status": "reachable. The page \"Trending today\" holds 21 repositories, all of them read; 13 have a subject word in the name or description.",
+      "items": [
+        {
+          "title": "NVIDIA/NOCA",
+          "who": "NVIDIA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "discussion": "",
+          "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "when": null,
+          "number": 3282,
+          "number_is": "stars gained today",
+          "second_number": 7108,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent"
+          ]
+        },
+        {
+          "title": "google/GNM",
+          "who": "google",
+          "url": "https://github.com/google/GNM",
+          "discussion": "",
+          "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "when": null,
+          "number": 2300,
+          "number_is": "stars gained today",
+          "second_number": 7626,
+          "second_number_is": "stars in all",
+          "subject_words": []
+        },
+        {
+          "title": "Leonxlnx/cinetic",
+          "who": "Leonxlnx",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "discussion": "",
+          "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "when": null,
+          "number": 1932,
+          "number_is": "stars gained today",
+          "second_number": 9777,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent",
+            "coding"
+          ]
+        },
+        {
+          "title": "openhackai/OpenHack",
+          "who": "openhackai",
+          "url": "https://github.com/openhackai/OpenHack",
+          "discussion": "",
+          "summary": "The #1 Open Source Pentest Harness",
+          "when": null,
+          "number": 1088,
+          "number_is": "stars gained today",
+          "second_number": 4568,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "harness"
+          ]
+        },
+        {
+          "title": "NVIDIA/garak",
+          "who": "NVIDIA",
+          "url": "https://github.com/NVIDIA/garak",
+          "discussion": "",
+          "summary": "the LLM vulnerability scanner",
+          "when": null,
+          "number": 1024,
+          "number_is": "stars gained today",
+          "second_number": 12228,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "llm"
+          ]
+        },
+        {
+          "title": "google-research/harness2",
+          "who": "google-research",
+          "url": "https://github.com/google-research/harness2",
+          "discussion": "",
+          "summary": "",
+          "when": null,
+          "number": 941,
+          "number_is": "stars gained today",
+          "second_number": 31948,
+          "second_number_is": "stars in all",
+          "subject_words": []
+        },
+        {
+          "title": "MengTo/Skills",
+          "who": "MengTo",
+          "url": "https://github.com/MengTo/Skills",
+          "discussion": "",
+          "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+          "when": null,
+          "number": 918,
+          "number_is": "stars gained today",
+          "second_number": 12839,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent",
+            "agents",
+            "coding",
+            "claude",
+            "codex",
+            "cursor"
+          ]
+        },
+        {
+          "title": "HKUDS/Vibe-Trading",
+          "who": "HKUDS",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "discussion": "",
+          "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "when": null,
+          "number": 829,
+          "number_is": "stars gained today",
+          "second_number": 42069,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent"
+          ]
+        },
+        {
+          "title": "sickn33/agentic-awesome-skills",
+          "who": "sickn33",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "discussion": "",
+          "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "when": null,
+          "number": 826,
+          "number_is": "stars gained today",
+          "second_number": 53959,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent",
+            "agentic",
+            "claude",
+            "claude code",
+            "codex",
+            "cursor",
+            "mcp",
+            "gemini"
+          ]
+        },
+        {
+          "title": "fastrepl/anarlog",
+          "who": "fastrepl",
+          "url": "https://github.com/fastrepl/anarlog",
+          "discussion": "",
+          "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "when": null,
+          "number": 803,
+          "number_is": "stars gained today",
+          "second_number": 12905,
+          "second_number_is": "stars in all",
+          "subject_words": []
+        },
+        {
+          "title": "deepseek-ai/3FS",
+          "who": "deepseek-ai",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "discussion": "",
+          "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "when": null,
+          "number": 568,
+          "number_is": "stars gained today",
+          "second_number": 11889,
+          "second_number_is": "stars in all",
+          "subject_words": []
+        },
+        {
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "who": "nextlevelbuilder",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "discussion": "",
+          "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "when": null,
+          "number": 415,
+          "number_is": "stars gained today",
+          "second_number": 166684,
+          "second_number_is": "stars in all",
+          "subject_words": []
+        },
+        {
+          "title": "hacksider/Deep-Live-Cam",
+          "who": "hacksider",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "discussion": "",
+          "summary": "real time face swap and one-click video deepfake with only a single image",
+          "when": null,
+          "number": 412,
+          "number_is": "stars gained today",
+          "second_number": 100298,
+          "second_number_is": "stars in all",
+          "subject_words": []
+        },
+        {
+          "title": "kalil0321/reverse-api-engineer",
+          "who": "kalil0321",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "discussion": "",
+          "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "when": null,
+          "number": 341,
+          "number_is": "stars gained today",
+          "second_number": 6918,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "claude",
+            "claude code",
+            "codex",
+            "cursor",
+            "opencode"
+          ]
+        },
+        {
+          "title": "1jehuang/jcode",
+          "who": "1jehuang",
+          "url": "https://github.com/1jehuang/jcode",
+          "discussion": "",
+          "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+          "when": null,
+          "number": 336,
+          "number_is": "stars gained today",
+          "second_number": 23604,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent",
+            "multi-agent",
+            "coding",
+            "harness"
+          ]
+        },
+        {
+          "title": "earendil-works/pi",
+          "who": "earendil-works",
+          "url": "https://github.com/earendil-works/pi",
+          "discussion": "",
+          "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "when": null,
+          "number": 310,
+          "number_is": "stars gained today",
+          "second_number": 128268,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent",
+            "coding",
+            "llm"
+          ]
+        },
+        {
+          "title": "Jakubantalik/transitions.dev",
+          "who": "Jakubantalik",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "discussion": "",
+          "summary": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+          "when": null,
+          "number": 110,
+          "number_is": "stars gained today",
+          "second_number": 7208,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent"
+          ]
+        },
+        {
+          "title": "google/skills",
+          "who": "google",
+          "url": "https://github.com/google/skills",
+          "discussion": "",
+          "summary": "Agent Skills for Google products and technologies",
+          "when": null,
+          "number": 109,
+          "number_is": "stars gained today",
+          "second_number": 26526,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent"
+          ]
+        },
+        {
+          "title": "alibaba/open-code-review",
+          "who": "alibaba",
+          "url": "https://github.com/alibaba/open-code-review",
+          "discussion": "",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "when": null,
+          "number": 55,
+          "number_is": "stars gained today",
+          "second_number": 59801,
+          "second_number_is": "stars in all",
+          "subject_words": [
+            "agent",
+            "llm",
+            "openai",
+            "anthropic"
+          ]
+        },
+        {
+          "title": "vitejs/vite",
+          "who": "vitejs",
+          "url": "https://github.com/vitejs/vite",
+          "discussion": "",
+          "summary": "Next generation frontend tooling. It's fast!",
+          "when": null,
+          "number": 32,
+          "number_is": "stars gained today",
+          "second_number": 84638,
+          "second_number_is": "stars in all",
+          "subject_words": []
+        },
+        {
+          "title": "twbs/bootstrap",
+          "who": "twbs",
+          "url": "https://github.com/twbs/bootstrap",
+          "discussion": "",
+          "summary": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "when": null,
+          "number": 16,
+          "number_is": "stars gained today",
+          "second_number": 175241,
+          "second_number_is": "stars in all",
+          "subject_words": []
+        }
+      ]
+    },
+    {
+      "source": "github-new",
+      "reachable": true,
+      "status": "reachable. Repositories created inside the window with at least 50 stars: 27 (the first 100 by stars are read); 7 have a subject word in the name or description.",
+      "items": [
+        {
+          "title": "ktiays/UiUi",
+          "who": "ktiays",
+          "url": "https://github.com/ktiays/UiUi",
+          "discussion": "",
+          "summary": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+          "when": "2026-12-21T16:38:31+04:00",
+          "number": 289,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "Destroyerterbarn/PClabs",
+          "who": "Destroyerterbarn",
+          "url": "https://github.com/Destroyerterbarn/PClabs",
+          "discussion": "",
+          "summary": "",
+          "when": "2026-12-22T00:56:34+04:00",
+          "number": 273,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "madriztra/Madify",
+          "who": "madriztra",
+          "url": "https://github.com/madriztra/Madify",
+          "discussion": "",
+          "summary": "Lightweight web browser for Windows 10 and 11, written in Rust. Under 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
+          "when": "2026-12-21T15:48:14+04:00",
+          "number": 270,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "adhikary97/RingScope",
+          "who": "adhikary97",
+          "url": "https://github.com/adhikary97/RingScope",
+          "discussion": "",
+          "summary": "Local-first iOS dashboard for Oura Ring 4 over Bluetooth",
+          "when": "2026-12-22T01:01:46+04:00",
+          "number": 265,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "samiahraf/proxy-server",
+          "who": "samiahraf",
+          "url": "https://github.com/samiahraf/proxy-server",
+          "discussion": "",
+          "summary": "Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxies with real HTTP checks, serves live results through a REST API and dashboard. Live demo: https://samiahrafnirob.com/proxy-server/",
+          "when": "2026-12-21T15:55:43+04:00",
+          "number": 156,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "Sea-of-Thieves-Hck/.github",
+          "who": "Sea-of-Thieves-Hck",
+          "url": "https://github.com/Sea-of-Thieves-Hck/.github",
+          "discussion": "",
+          "summary": "Medusa is a third-party cheat utility associated with Sea of Thieves. It is designed for players looking for additional game-related tools and options outside the standard experience.",
+          "when": "2026-12-22T03:30:46+04:00",
+          "number": 149,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "mengxizhuo/fuckAIGC",
+          "who": "mengxizhuo",
+          "url": "https://github.com/mengxizhuo/fuckAIGC",
+          "discussion": "",
+          "summary": "Lower AIGC rate",
+          "when": "2026-12-21T17:52:13+04:00",
+          "number": 145,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "Minecraft-Jenny-Mod-Download/.github",
+          "who": "Minecraft-Jenny-Mod-Download",
+          "url": "https://github.com/Minecraft-Jenny-Mod-Download/.github",
+          "discussion": "",
+          "summary": "Minecraft Jenny Mod is a fan-made modification that expands the Minecraft experience with custom characters, companion interactions, animations, and additional gameplay elements.",
+          "when": "2026-12-21T19:27:52+04:00",
+          "number": 137,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "sixm-qbcore/sixm-qbcore",
+          "who": "sixm-qbcore",
+          "url": "https://github.com/sixm-qbcore/sixm-qbcore",
+          "discussion": "",
+          "summary": "GTA VI Roleplay (RP) — SixM • LeonidaMP is an independent FiveM-style multiplayer platform. Join RP servers, host your own city, and build custom scripts.",
+          "when": "2026-12-21T22:31:04+04:00",
+          "number": 127,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "Hogwart-Legacy-Hck/.github",
+          "who": "Hogwart-Legacy-Hck",
+          "url": "https://github.com/Hogwart-Legacy-Hck/.github",
+          "discussion": "",
+          "summary": "Hogwarts Legacy is an open-world action RPG set in the Wizarding World, allowing players to explore Hogwarts, learn powerful spells, and uncover ancient magical secrets.",
+          "when": "2026-12-22T04:01:36+04:00",
+          "number": 92,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "joshpuckett/papero-engine",
+          "who": "joshpuckett",
+          "url": "https://github.com/joshpuckett/papero-engine",
+          "discussion": "",
+          "summary": "Papero’s browser-based scan restoration engine. Straighten pages, correct perspective, soften shadows and match margins in TypeScript.",
+          "when": "2026-12-21T17:39:55+04:00",
+          "number": 91,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "OpenSourceAds/developer-spotlight",
+          "who": "OpenSourceAds",
+          "url": "https://github.com/OpenSourceAds/developer-spotlight",
+          "discussion": "",
+          "summary": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.",
+          "when": "2026-12-21T20:13:41+04:00",
+          "number": 90,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "mjie159357-svg/FormFoundry",
+          "who": "mjie159357-svg",
+          "url": "https://github.com/mjie159357-svg/FormFoundry",
+          "discussion": "",
+          "summary": "FormFoundry 形造台：把一句产品需求变成 12 套可编辑、可导出的三维方案，本地运行的三维设计提案工作台。",
+          "when": "2026-12-22T11:13:47+04:00",
+          "number": 90,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "musadosmeme/Project-Genesis",
+          "who": "musadosmeme",
+          "url": "https://github.com/musadosmeme/Project-Genesis",
+          "discussion": "",
+          "summary": "Artificial-life lab built for GPT-Ada: the model writes the laws of physics, evolution does the rest. Digital organisms with heritable DNA and evolvable neural brains hunt, school and learn to flee.",
+          "when": "2026-12-21T22:43:42+04:00",
+          "number": 85,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "gpt"
+          ]
+        },
+        {
+          "title": "zhaoboy9692/txsp-media-relay",
+          "who": "zhaoboy9692",
+          "url": "https://github.com/zhaoboy9692/txsp-media-relay",
+          "discussion": "",
+          "summary": "Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)",
+          "when": "2026-12-22T06:33:25+04:00",
+          "number": 84,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "RitOnchain/open-fable-alternatives",
+          "who": "RitOnchain",
+          "url": "https://github.com/RitOnchain/open-fable-alternatives",
+          "discussion": "",
+          "summary": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, coding agents, phone and free cloud GPUs, with setup for every device.",
+          "when": "2026-12-21T19:03:22+04:00",
+          "number": 73,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "agents",
+            "coding",
+            "claude",
+            "fable"
+          ]
+        },
+        {
+          "title": "OrangeOrcaDraws/gemini-chan-theme",
+          "who": "OrangeOrcaDraws",
+          "url": "https://github.com/OrangeOrcaDraws/gemini-chan-theme",
+          "discussion": "",
+          "summary": "Gemini-chan Elements — Carbon, Neon & Helium animated UI theme trilogy for Google Antigravity",
+          "when": "2026-12-21T19:50:19+04:00",
+          "number": 71,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "antigravity",
+            "gemini"
+          ]
+        },
+        {
+          "title": "Pillaroufigure/moon-animator-2-rblx-plugin",
+          "who": "Pillaroufigure",
+          "url": "https://github.com/Pillaroufigure/moon-animator-2-rblx-plugin",
+          "discussion": "",
+          "summary": "Moon Animator 2 is a popular Roblox Studio animation plugin featuring a timeline editor, keyframe easing, camera rigging, and multi-character support. Game developers and machinima creators use it to craft cutscenes, complex character movements, and smooth cinematic sequences inside Roblox.",
+          "when": "2026-12-21T16:33:48+04:00",
+          "number": 66,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "Sujalx77/RustyRelay",
+          "who": "Sujalx77",
+          "url": "https://github.com/Sujalx77/RustyRelay",
+          "discussion": "",
+          "summary": "Lightweight, clean-room, low-latency audio streaming from Windows PC to Android or any browser — written in Rust.",
+          "when": "2026-12-21T20:06:09+04:00",
+          "number": 64,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "ninehills/weixin-runtime",
+          "who": "ninehills",
+          "url": "https://github.com/ninehills/weixin-runtime",
+          "discussion": "",
+          "summary": "Unified WeChat Linux desktop (Selkies + Pelorus) and local history CLI/MCP (wx-cli) in one container",
+          "when": "2026-12-21T18:59:46+04:00",
+          "number": 59,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "mcp"
+          ]
+        },
+        {
+          "title": "next-wong/FamiLite",
+          "who": "next-wong",
+          "url": "https://github.com/next-wong/FamiLite",
+          "discussion": "",
+          "summary": "?? ESP32-S3 ???????(NES/Famicom)?????,6502 CPU / PPU / APU / Mapper ??????",
+          "when": "2026-12-21T21:04:22+04:00",
+          "number": 58,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "pingdotgg/ts-rattle",
+          "who": "pingdotgg",
+          "url": "https://github.com/pingdotgg/ts-rattle",
+          "discussion": "",
+          "summary": "An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle",
+          "when": "2026-12-22T00:47:30+04:00",
+          "number": 56,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "claude",
+            "opus"
+          ]
+        },
+        {
+          "title": "quan-viet/agent-cli",
+          "who": "quan-viet",
+          "url": "https://github.com/quan-viet/agent-cli",
+          "discussion": "",
+          "summary": "",
+          "when": "2026-12-22T11:44:13+04:00",
+          "number": 52,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent"
+          ]
+        },
+        {
+          "title": "BlockFreighter/rrvaley-hwid-spoofer",
+          "who": "BlockFreighter",
+          "url": "https://github.com/BlockFreighter/rrvaley-hwid-spoofer",
+          "discussion": "",
+          "summary": "Free HWID Spoofer for Windows 10/11. One-click reset of disk, SMBIOS, MAC and registry IDs. Backup & restore. No key, no payment.",
+          "when": "2026-12-22T03:55:37+04:00",
+          "number": 51,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "GenesysBrainLLD/brain_core",
+          "who": "GenesysBrainLLD",
+          "url": "https://github.com/GenesysBrainLLD/brain_core",
+          "discussion": "",
+          "summary": "Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.",
+          "when": "2026-12-21T20:34:15+04:00",
+          "number": 51,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents"
+          ]
+        },
+        {
+          "title": "GraphHoopoeVelocity5/blockcypher-crypto-wallet-tracker",
+          "who": "GraphHoopoeVelocity5",
+          "url": "https://github.com/GraphHoopoeVelocity5/blockcypher-crypto-wallet-tracker",
+          "discussion": "",
+          "summary": "BlockCypher Crypto Wallet Tracker uses the BlockCypher API to monitor balances, transactions, and confirmations across Bitcoin, Litecoin, and Ethereum addresses. Developers and traders use it for real-time webhook alerts, wallet audits, and live blockchain data integration.",
+          "when": "2026-12-21T16:49:40+04:00",
+          "number": 50,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        },
+        {
+          "title": "onmegsuisami/brouter-offline-navigation",
+          "who": "onmegsuisami",
+          "url": "https://github.com/onmegsuisami/brouter-offline-navigation",
+          "discussion": "",
+          "summary": "BRouter Offline Navigation is a configurable offline routing engine for Android and desktop that calculates bike, hike, and car routes using OpenStreetMap data and elevation profiles. Cyclists, hikers, and outdoor travelers pair it with apps like OsmAnd or Locus Map to plan custom, network-free routes with fine-grained profile rules.",
+          "when": "2026-12-21T20:27:35+04:00",
+          "number": 50,
+          "number_is": "stars",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": []
+        }
+      ]
+    },
+    {
+      "source": "arxiv",
+      "reachable": true,
+      "status": "reachable. The newest 400 papers of the sections cs.AI, cs.SE, cs.CL, cs.MA were read; 167 were submitted inside the window; 88 have a subject word. arXiv has no likes or votes: the order is the count of subject words (3 for each in the title, 1 for each in the abstract), not popularity.",
+      "items": [
+        {
+          "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+          "who": "Henry R. Ehrenberg and 6 others",
+          "url": "https://arxiv.org/abs/2612.35119",
+          "discussion": "",
+          "summary": "Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating and fixing bugs from user-reported symptoms, and writing high-quality code that meets broader codebase standards. However, popular benchmarks evaluate agents like \"junior\" software engineers, with highly specified instructions and a focus on behavioral correctness alone. This gap is a consequence of standard grading approaches: pre-written verifiers require full interface specification while LLM-as-a-judge approaches give up the reliability of exec...",
+          "when": "2026-12-21T20:21:22+04:00",
+          "number": 14,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "coding",
+            "swe-bench",
+            "agent",
+            "llm"
+          ]
+        },
+        {
+          "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+          "who": "Yanru Jiang, Jay Patel",
+          "url": "https://arxiv.org/abs/2612.35473",
+          "discussion": "",
+          "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitiv...",
+          "when": "2026-12-21T22:49:04+04:00",
+          "number": 13,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "multi-agent",
+            "llms",
+            "agents",
+            "llm"
+          ]
+        },
+        {
+          "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+          "who": "Yonghao Wang and 3 others",
+          "url": "https://arxiv.org/abs/2612.35246",
+          "discussion": "",
+          "summary": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexity of gate-level netlists, the need for precise circuit manipulation, and the dependencies among multi-step instructions. In this work, we present a tool-augmented LLM agent for netlist question answering (QA), analysis, and transformation. The proposed framework integrates intent-aware tool routing,...",
+          "when": "2026-12-21T21:15:12+04:00",
+          "number": 12,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "llm",
+            "agents",
+            "claude",
+            "llms",
+            "gpt"
+          ]
+        },
+        {
+          "title": "Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems",
+          "who": "Yuqi Cheng and 4 others",
+          "url": "https://arxiv.org/abs/2612.34994",
+          "discussion": "",
+          "summary": "Effective collaboration in Large Language Model (LLM)-based multi-agent systems (MAS) requires communication that adapts to how agents can improve one another's evolving reasoning. However, existing approaches based on task or query information or overall agent assessments do not directly identify which reasoning states can provide useful corrections to a particular peer. We introduce refinement-specific communication and instantiate it in LoRIT, a training-free framework that organizes communication around directional, recipient-specific opportunities for reasoning improvement. Agents assess...",
+          "when": "2026-12-21T19:17:00+04:00",
+          "number": 11,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "multi-agent",
+            "agents",
+            "coding",
+            "llm"
+          ]
+        },
+        {
+          "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+          "who": "Ming Chen and 11 others",
+          "url": "https://arxiv.org/abs/2612.35488",
+          "discussion": "",
+          "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V design...",
+          "when": "2026-12-21T22:53:11+04:00",
+          "number": 10,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "llm",
+            "agent",
+            "gpt"
+          ]
+        },
+        {
+          "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+          "who": "Peisong Wang and 8 others",
+          "url": "https://arxiv.org/abs/2612.34655",
+          "discussion": "",
+          "summary": "Evaluating whether LLM coding agents can build complete, stateful software systems from dense written specifications remains a critical challenge in software engineering. Existing coding benchmarks primarily focus on short-program synthesis or repository repair, leaving open how faithfully agents implement interdependent rules that only interact over long execution histories. Systematically testing such interactions is also difficult because untargeted execution rarely reaches deep, rule-specific states. To address these challenges, our key idea is to use board game digitization with a non-vis...",
+          "when": "2026-12-21T16:25:13+04:00",
+          "number": 10,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "llm",
+            "coding",
+            "gpt"
+          ]
+        },
+        {
+          "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+          "who": "Xintian Li and 2 others",
+          "url": "https://arxiv.org/abs/2612.35410",
+          "discussion": "",
+          "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert r...",
+          "when": "2026-12-21T22:23:37+04:00",
+          "number": 9,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "llm",
+            "agent"
+          ]
+        },
+        {
+          "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+          "who": "Arnav Gudibande and 9 others",
+          "url": "https://arxiv.org/abs/2612.35149",
+          "discussion": "",
+          "summary": "Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply investigate under tight cost and latency constraints. This paper introduces Hydra, a scalable asynchronous multi-agent reinforcement learning (RL) system for research. Teams of agents run web searches and parse pages in a code-execution sandbox and coordinate through direct peer messaging. Starting from a 321B-parameter GLM-5.3-Flash base model, Hydra is trained on a web curriculum of open-ended tasks verified directly against retrieved web sour...",
+          "when": "2026-12-21T20:32:31+04:00",
+          "number": 9,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "multi-agent",
+            "agents"
+          ]
+        },
+        {
+          "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics",
+          "who": "Zeno Geradts",
+          "url": "https://arxiv.org/abs/2612.35142",
+          "discussion": "",
+          "summary": "Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can the surviving evidence distinguish competing causal histories, and how should a forensic scientist report the result when it cannot? We separate the latent causal history from the processes that gene...",
+          "when": "2026-12-21T20:29:59+04:00",
+          "number": 9,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "multi-agent",
+            "agents"
+          ]
+        },
+        {
+          "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+          "who": "Shuqi Lu and 11 others",
+          "url": "https://arxiv.org/abs/2612.34691",
+          "discussion": "",
+          "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved in...",
+          "when": "2026-12-21T16:47:46+04:00",
+          "number": 8,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "agent",
+            "coding",
+            "llm",
+            "gpt"
+          ]
+        },
+        {
+          "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+          "who": "Callin M. Switzer, Juan Pablo De la Cruz Weinstein",
+          "url": "https://arxiv.org/abs/2612.35420",
+          "discussion": "",
+          "summary": "An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving from an LLM-wiki improves answer quality and lowers query cost. We measured answer quality as claim recall, the fraction of reference facts present in an answer. We attributed each missing fact to its first failing stage among sources, compilation, retrieval, and answer generation. We built wikis from 150 to 600 EnterpriseRAG-Bench documents with Claude Sonnet 4.6 and Qwen3-32B. A file-browsing agent answered 100 single-hop questions from each wiki and its raw sources. Claim...",
+          "when": "2026-12-21T22:29:26+04:00",
+          "number": 7,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llm",
+            "agent",
+            "claude",
+            "sonnet"
+          ]
+        },
+        {
+          "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+          "who": "Ziyang Zhou and 4 others",
+          "url": "https://arxiv.org/abs/2612.35114",
+          "discussion": "",
+          "summary": "Recursive self-improving (RSI) agents learn from their own experience by updating either their model weights or, with the model frozen, the prompts, skills and code of their harness. Most harness-level methods keep an edit whenever it raises the benchmark mean, yet an edit learned from a few failures acts on every later input, so it can break answers the agent already got right and fail to transfer to unseen tasks. We introduce CLS-RSI, which follows complementary learning systems (CLS) theory and separates two update speeds: a fast wake stage admits scoped skills and code only if they fix mor...",
+          "when": "2026-12-21T20:18:36+04:00",
+          "number": 7,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "agent",
+            "coding",
+            "harness"
+          ]
+        },
+        {
+          "title": "ARBB: A Tool for Agentic Black-Box Testing of REST APIs with Metamorphic Oracles",
+          "who": "Shehroz Khan and 3 others",
+          "url": "https://arxiv.org/abs/2612.35107",
+          "discussion": "",
+          "summary": "ARBB (Agentic Rest Black Box) is an automated black-box testing tool for REST APIs. It derives tests from the OpenAPI specification and aims to maximize API operation coverage and fault detection. It employs LLM-based agents and reward-driven test generation to explore API behavior, while metamorphic relations are used to detect faults beyond HTTP server errors. Agent reasoning is performed asynchronously using a small, locally hosted language model, allowing test execution to proceed independently of model inference. ARBB received the Gold API Tester and Road Runner badges at the ICSE REST Le...",
+          "when": "2026-12-21T20:11:46+04:00",
+          "number": 7,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agentic",
+            "agent",
+            "agents",
+            "llm"
+          ]
+        },
+        {
+          "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+          "who": "Quinn Burke and 14 others",
+          "url": "https://arxiv.org/abs/2612.35297",
+          "discussion": "",
+          "summary": "AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and monitoring, to repairing failures. Each attempt runs against a high-fidelity AWS emulator and is programmatically graded on the final state of the environment, action safety, and cost. Our findings show that even the best agents are not yet capable DevOps engineers. Across ten models and six agent harn...",
+          "when": "2026-12-21T21:32:37+04:00",
+          "number": 6,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "agent",
+            "coding"
+          ]
+        },
+        {
+          "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+          "who": "Jing Liu and 7 others",
+          "url": "https://arxiv.org/abs/2612.35284",
+          "discussion": "",
+          "summary": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task: rotating a face-down tabletop on a bench while keeping it flat and supported. In our run, AMP with generated fixed skills turned the tabletop 21$^\\circ$ of the required 90$^\\circ$, and AMP with adaptive skills learned from nine trials of experience reached 57$^\\circ$ in its tenth trial, with 96.3%...",
+          "when": "2026-12-21T21:25:56+04:00",
+          "number": 6,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agentic",
+            "agent",
+            "agents"
+          ]
+        },
+        {
+          "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+          "who": "Zahra Dehghanighobadi and 5 others",
+          "url": "https://arxiv.org/abs/2612.35267",
+          "discussion": "",
+          "summary": "One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correctness with the conventional route open or closes it without comparing against an unconstrained counterpart, and we find it is unstable: swapping incidental numbers alone costs models 6.1 to 12.3 points on OMEGA. We therefore build OMEGA-CONSTRAINT and OMNI-MAT...",
+          "when": "2026-12-21T21:20:44+04:00",
+          "number": 6,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llm",
+            "llms",
+            "gpt",
+            "harness"
+          ]
+        },
+        {
+          "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+          "who": "Yi Ren and 7 others",
+          "url": "https://arxiv.org/abs/2612.35130",
+          "discussion": "",
+          "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource u...",
+          "when": "2026-12-21T20:25:09+04:00",
+          "number": 6,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "agent",
+            "gpt"
+          ]
+        },
+        {
+          "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
+          "who": "Yixuan Tang, Yi Yang",
+          "url": "https://arxiv.org/abs/2612.34997",
+          "discussion": "",
+          "summary": "Retrieved passages are relevant to a query when they provide the information needed to answer it. Existing training-free LLM rerankers estimate this relevance from query-key (QK) attention scores, assuming that passages receiving higher attention are more relevant. However, QK attention only reflects where the model looks and often favors passages that repeat query terms, whereas the information actually used to form the answer passes through the output-value (OV) circuit. In this work, we propose OVHead, a training-free reranking framework that measures how much each passage contributes to th...",
+          "when": "2026-12-21T19:20:07+04:00",
+          "number": 6,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llm",
+            "agentic",
+            "llms"
+          ]
+        },
+        {
+          "title": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
+          "who": "Chong Chen and 5 others",
+          "url": "https://arxiv.org/abs/2612.34920",
+          "discussion": "",
+          "summary": "Large language models have enabled autonomous agents that can use tools, complete tasks, and interact with other agents with limited human supervision. This growing agent ecosystem requires reliable mechanisms for agent discovery and delegation. To address this need, the proposed ERC-8004 protocol allows agents to publish on-chain identities and reputation records. However, ERC-8004 also introduces new security risks when registry information does not match actual agent behavior. Registered agents may be unavailable, misleading, or inconsistent with their advertised capabilities, thereby under...",
+          "when": "2026-12-21T18:42:57+04:00",
+          "number": 6,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "agents",
+            "mcp"
+          ]
+        },
+        {
+          "title": "What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub",
+          "who": "Fabian Meerkötter and 9 others",
+          "url": "https://arxiv.org/abs/2612.34896",
+          "discussion": "",
+          "summary": "AI coding agents have enabled a new class of developers who commit code at volumes an order of magnitude above historical norms. We present a longitudinal, commit-level study of nine such hyperactive AI-augmented developers on GitHub: 146,587 commits across 443 repositories, from September 2025 to April 2026. We study temporal and spatial work patterns, coding agent harness usage, commit characteristics, and the quality of the resulting codebases. We find that (1) the cohort commits at night and on weekends, unlike the nine-to-five schedule of pre-agent developers, and the median developer tou...",
+          "when": "2026-12-21T18:30:40+04:00",
+          "number": 6,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "agents",
+            "coding",
+            "claude",
+            "claude code",
+            "harness"
+          ]
+        },
+        {
+          "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+          "who": "Xinglang Zhang and 5 others",
+          "url": "https://arxiv.org/abs/2612.34628",
+          "discussion": "",
+          "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrato...",
+          "when": "2026-12-21T16:11:29+04:00",
+          "number": 6,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "agents",
+            "multi-agent"
+          ]
+        },
+        {
+          "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+          "who": "Sharpa and 29 others",
+          "url": "https://arxiv.org/abs/2612.35449",
+          "discussion": "",
+          "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA...",
+          "when": "2026-12-21T22:44:21+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agentic",
+            "harness"
+          ]
+        },
+        {
+          "title": "Intellect-4",
+          "who": "Prime Intellect Team and 36 others",
+          "url": "https://arxiv.org/abs/2612.35428",
+          "discussion": "",
+          "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it ope...",
+          "when": "2026-12-21T22:33:03+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "agents",
+            "agentic",
+            "coding",
+            "harness"
+          ]
+        },
+        {
+          "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+          "who": "Matteo Rufolo and 2 others",
+          "url": "https://arxiv.org/abs/2612.35346",
+          "discussion": "",
+          "summary": "Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and training of dynamical models. This paper assesses the versatility of ASIA across ten benchmark problems from the Nonlinear Benchmark repository using a fixed search protocol and computational budget. For each benchmark, ASIA adapts its search strategy, proposing architectures and training procedures th...",
+          "when": "2026-12-21T21:55:06+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agentic",
+            "agent",
+            "agents"
+          ]
+        },
+        {
+          "title": "Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View",
+          "who": "Alexander Kvalvaag and 2 others",
+          "url": "https://arxiv.org/abs/2612.35294",
+          "discussion": "",
+          "summary": "Complex decision-making requires weighing trade-offs from multiple perspectives. While recent Large Language Models (LLMs) have shown impressive reasoning capabilities, it remains unclear whether they can apply structured cognitive frameworks - Mental Models~(MMs) - to guide their decisions, and whether combining multiple MMs improves their outputs. We construct a novel dataset of 40 decision-making scenarios and evaluate ten LLMs with zero, one, or two MMs supplied in the prompt. Crucially, in a human evaluation of four LLMs on 20 challenging questions, prompting with two MMs yields higher sc...",
+          "when": "2026-12-21T21:29:58+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llm",
+            "llms"
+          ]
+        },
+        {
+          "title": "\"Should I Follow My Heart or Focus on My Career?\": Identity Disclosure Shapes Sycophancy in LLM Personal Advice",
+          "who": "Vera Neplenbroek and 4 others",
+          "url": "https://arxiv.org/abs/2612.35209",
+          "discussion": "",
+          "summary": "LLMs increasingly offer personal advice, yet they tend to excessively favor the user's perspective. Prior work has provided early evidence that demographic and personality information about the advice seeker is linked to differences in such sycophantic behavior, but it remains unclear how other aspects of a person's multifaceted identity such as their self-conceptions or their life experiences, naturally disclosed through conversation, shape sycophancy. To address this gap, we investigate how identity disclosures by the user influence sycophancy in LLM-generated advice, including whether this...",
+          "when": "2026-12-21T20:57:16+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llm",
+            "llms"
+          ]
+        },
+        {
+          "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+          "who": "Jun Xue, Wei Zhang",
+          "url": "https://arxiv.org/abs/2612.35138",
+          "discussion": "",
+          "summary": "We study how a single agent coordinates locomotion and manipulation on simulated bipedal humanoids and wheeled robots. Given onboard observations, GPT-6.3 Astra issues direct commands or writes programs that respond to sensor feedback. Across 10 simulation benchmarks, the agent passed 72 of 145 tasks (49.66%) with one seed per task and no vision-language-action policy. We used benchmark task predicates under local budgets and termination rules that differ from published protocols. Programs accounted for 96.0% of tool calls. In 5,315 action receipts, we found evidence contradicting at least one...",
+          "when": "2026-12-21T20:28:02+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "gpt"
+          ]
+        },
+        {
+          "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+          "who": "Huihui Xu and 49 others",
+          "url": "https://arxiv.org/abs/2612.35112",
+          "discussion": "",
+          "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through pl...",
+          "when": "2026-12-21T20:16:31+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "agent"
+          ]
+        },
+        {
+          "title": "Can We Trust LLMs for Typological Annotation? A Feature-Level Trust Analysis across Grambank and WALS",
+          "who": "Stergios Chatzikyriakidis, Socrates Vakirtzian",
+          "url": "https://arxiv.org/abs/2612.34970",
+          "discussion": "",
+          "summary": "Quantitative typology relies on reference databases such as WALS and Grambank, yet the data are far from complete and large parts of both resources remain uncoded. LLMs are an obvious candidate for filling parts of these gaps. In this paper, we test the ability of LLMs for typological annotation by testing ten LLMs on Grambank (75 languages) and WALS (39 and 998 languages), both without context and, where treebanks exist, with evidence retrieved from treebanks and descriptive grammars. Each feature is assessed on its own w.r.t. its majority value and a model-free predictor copying values from...",
+          "when": "2026-12-21T19:06:21+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llms",
+            "gpt"
+          ]
+        },
+        {
+          "title": "HALBench: Evaluating Agents on a French Live Scholarly API",
+          "who": "Estelle Zheng and 3 others",
+          "url": "https://arxiv.org/abs/2612.34938",
+          "discussion": "",
+          "summary": "Questions about research papers, such as how many conference papers a laboratory published in a period, need complete paper lists and exact numbers rather than a few relevant examples. We introduce HALBench, a benchmark of 263 French questions that agents answer by querying the live public API of HAL, France's national open archive. The questions ask for paper lists, count comparisons, and ratios; nine have no matching papers. For each question, a reference program queries HAL to collect the expected papers and compute the answer. Because HAL records keep changing, these programs can be rerun...",
+          "when": "2026-12-21T18:49:02+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "agent"
+          ]
+        },
+        {
+          "title": "Marketing to Shopping Agents: When More Recommendations Lead to Fewer Authorised Orders",
+          "who": "Mohammad Amin Abbasi, Farnaz Sadat Mirnezami",
+          "url": "https://arxiv.org/abs/2612.34869",
+          "discussion": "",
+          "summary": "Promoting one product to a shopping agent can cost a retailer sales across its range. An agent uses commercial information to compare offers and to establish whether a shopper's instructions permit a purchase. A cue that changes the preferred offer can displace an alternative whose terms were easier to verify. Conversely, evidence that resolves the last outstanding condition can enable a purchase without changing a single ranking. We integrate research on consideration, delegation and disclosure with studies of shopping agents, mapping seven commercial inputs to five decisions. Experiments doc...",
+          "when": "2026-12-21T18:17:19+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "agent"
+          ]
+        },
+        {
+          "title": "Same Agent, Different Conclusion: Why Recovery-Method Evaluation Is Underspecified",
+          "who": "Ruofan Xing and 3 others",
+          "url": "https://arxiv.org/abs/2612.34839",
+          "discussion": "",
+          "summary": "Tool-using agents recover from execution failures by retrying a call or switching tools, which is what lets one finish in a complex environment. Every comparison of such methods is scored by a rule that either counts the calls or ignores them, and each case can decide the result. Where they are counted, a repair that should have rescued a failure turns a correct episode into a wrong one: a tool returns empty, the agent retries, and the extra call breaks the match against the gold answer. The effect is not incidental: a reference agent, the middleware it ships with, and a benchmark's checker co...",
+          "when": "2026-12-21T18:04:24+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "agents"
+          ]
+        },
+        {
+          "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+          "who": "Yixiang Zhu and 4 others",
+          "url": "https://arxiv.org/abs/2612.34811",
+          "discussion": "",
+          "summary": "Robot-use agents (RUAs) use vision-language models (VLMs) to write manipulation code, but run open-loop once motion starts, leaving robots blind to disturbances and deaf to speech. Existing work leaves this gap open: faster planners stay open-loop, prior monitors emit bare stops or couple to VLAs, and reactive policies need end-to-end retraining instead of wrapping modular planners. Making unmodified RUAs live is hard: VLMs up to 32B miss over half of stops, unified 7B-27B models hit a capacity-latency-precision trade-off while tested 7B-9B checkpoints fail at goal switching without replanning...",
+          "when": "2026-12-21T17:52:24+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agents",
+            "harness"
+          ]
+        },
+        {
+          "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+          "who": "Hyojun Ahn and 5 others",
+          "url": "https://arxiv.org/abs/2612.34804",
+          "discussion": "",
+          "summary": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,30...",
+          "when": "2026-12-21T17:47:39+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agentic",
+            "gpt"
+          ]
+        },
+        {
+          "title": "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge",
+          "who": "Shuochuan Li and 7 others",
+          "url": "https://arxiv.org/abs/2612.34761",
+          "discussion": "",
+          "summary": "Code review is a crucial practice for ensuring software quality, motivating extensive research on automated code review. Recent advances in code agents have further extended automated code review from analyzing isolated code changes to actively exploring repository-level context. However, existing agentic approaches rely on incremental, tool-based exploration and mainly use model parametric knowledge or predefined review rules. Such exploration driven by locally observed evidence may overlook cross-file evidence required for reliable review, while review knowledge in historical reviews (e.g.,...",
+          "when": "2026-12-21T17:26:17+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agent",
+            "agents",
+            "agentic",
+            "llms",
+            "harness"
+          ]
+        },
+        {
+          "title": "Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering",
+          "who": "Andrey Kiselev, Panagiota Chatzipetrou",
+          "url": "https://arxiv.org/abs/2612.34681",
+          "discussion": "",
+          "summary": "Modern software development is being reshaped by LLM-assisted workflows in which developers describe what must be done in natural language rather than specifying how to do it in code. Yet, the prompt, as the artifact at the center of this workflow, lacks portability, as prompts, even carefully engineered ones, do not reliably reproduce the same output when re-executed by a different developer, at a different time, or against an updated model. We call this the prompt transferability problem and argue that it is an under-examined barrier to scaling LLM-assisted development from individual to tea...",
+          "when": "2026-12-21T16:42:52+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llm",
+            "coding"
+          ]
+        },
+        {
+          "title": "Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection",
+          "who": "Junaid Akram and 3 others",
+          "url": "https://arxiv.org/abs/2612.34677",
+          "discussion": "",
+          "summary": "Software vulnerabilities pose a significant security risk, and large language models (LLMs) have shown promise for detecting them. In-context learning (ICL) enables LLMs to perform vulnerability detection using relevant examples without additional model training. However, sequence-based ICL methods rely primarily on textual code representations and may overlook the structural and semantic relationships needed to identify complex vulnerabilities. Objective: This study introduces Graph-Augmented In-Context Learning (GA-ICL), an approach that combines source-code structure and semantic representa...",
+          "when": "2026-12-21T16:39:16+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llm",
+            "llms"
+          ]
+        },
+        {
+          "title": "SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education",
+          "who": "Kwan Hui Lim and 4 others",
+          "url": "https://arxiv.org/abs/2612.34661",
+          "discussion": "",
+          "summary": "We present SAGE (Scaffolded, Audited, Guided Education), a deployable guardrailed LLM tutoring system for adult learners. Left unrestricted, chat assistants often hand over the answer, which can improve in-the-moment performance but may erode the self-regulation that supports durable learning. SAGE wraps a commercial LLM in interface-level guardrails that require learners to engage before the model answers: a lightweight intent classifier routes each turn to one of three self-regulated-learning scaffolds (write-your-approach-first, paraphrase-before-proceeding, attempt-before-reveal), so a req...",
+          "when": "2026-12-21T16:28:47+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "llm",
+            "agentic"
+          ]
+        },
+        {
+          "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+          "who": "Kwan Hui Lim and 2 others",
+          "url": "https://arxiv.org/abs/2612.34647",
+          "discussion": "",
+          "summary": "Tour-recommendation systems, including the recent wave of LLM-based travel planners, typically stop at plan generation: given a user request, they produce a single itinerary and stop. Once the trip starts, however, tourists are left to handle disruptions such as rain, growing queues, transit breakdowns, or user fatigue. We present AdaptTour, an agentic system that continues replanning after departure; its contribution is the overall control architecture. Mid-trip signals (weather, queue length, transit disruption, user fatigue, and free-text feedback) are fused into a single context snapshot,...",
+          "when": "2026-12-21T16:22:22+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "agentic",
+            "llm"
+          ]
+        },
+        {
+          "title": "Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics",
+          "who": "Hector M. Ramírez Contreras and 2 others",
+          "url": "https://arxiv.org/abs/2612.34578",
+          "discussion": "",
+          "summary": "LLMs increasingly serve as general-purpose information systems, including for factual queries about public statistics. In high-stakes domains such as migration, where data accuracy shapes both policy and public attitudes toward at-risk populations, models may answer queries about social groups unequally. We evaluate this concern empirically using GPT-4 Turbo, GPT-4o, GPT-5 chat, and GPT-5.1 on migration-related education statistics. Each model receives zero-shot queries on educational-attainment distributions for national and foreign citizens aged 25--54 across 34 European countries from 2020-...",
+          "when": "2026-12-21T15:40:04+04:00",
+          "number": 5,
+          "number_is": "subject-word score",
+          "second_number": 0,
+          "second_number_is": "",
+          "subject_words": [
+            "gpt",
+            "llms"
+          ]
+        }
+      ]
+    }
+  ],
+  "seen_in_more_than_one_source": []
+}

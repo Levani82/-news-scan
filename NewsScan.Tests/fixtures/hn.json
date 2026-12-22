@@ -1,0 +1,33 @@
+{
+ "hits": [
+  {
+   "author": "ubutler",
+   "created_at_i": 1797896060,
+   "num_comments": 630,
+   "objectID": "50999227",
+   "points": 2197,
+   "title": "\"I can't give you that tokenizer\"",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+  },
+  {
+   "author": "_hmj",
+   "created_at_i": 1797881762,
+   "num_comments": 1288,
+   "objectID": "50995718",
+   "points": 1192,
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "author": "ISNIT",
+   "created_at_i": 1797864465,
+   "num_comments": 466,
+   "objectID": "50991352",
+   "points": 895,
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "url": "https://simmsreeve.com/blog/lucky/"
+  }
+ ],
+ "nbHits": 3,
+ "nbPages": 1
+}
