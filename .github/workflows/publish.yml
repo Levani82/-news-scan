@@ -1,0 +1,50 @@
+# Builds the scan as ONE Linux program file and puts it on this repository's "Releases" shelf,
+# where anybody can download it without a key. The morning run (on Duet's computer) only downloads
+# that ready file. Nothing in the morning waits for this job.
+name: Publish program
+
+on:
+  # Runs when the program's code is pushed here. This is not a timetable: no clock is involved.
+  push:
+    branches: [main]
+    paths:
+      - "NewsScan/**"
+      - "NewsScan.Tests/**"
+      - ".github/workflows/publish.yml"
+  workflow_dispatch:      # the button "Run workflow", to build it again by hand
+
+permissions:
+  contents: write         # the run may put the file on the Releases shelf, and nothing else
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "9.0.x"
+
+      - name: Tests first. A program that fails its own tests is not published.
+        run: dotnet test NewsScan.Tests
+
+      # linux-x64 = for a Linux computer. self-contained = .NET itself is packed inside, so the
+      # computer that runs it needs no .NET. PublishSingleFile = everything in one file.
+      - name: Build one Linux file
+        run: dotnet publish NewsScan -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:DebugType=none -o dist
+
+      - name: Run the file once here, on Linux. A file that does not start is not published.
+        run: |
+          ./dist/NewsScan --out try
+          head -n 5 try/latest.md
+
+      # "program" is a fixed shelf name, so the download address never changes:
+      #   https://github.com/<owner>/<repository>/releases/download/program/NewsScan
+      - name: Put the file on the Releases shelf
+        env:
+          GH_TOKEN: ${{ github.token }}   # GitHub hands this to every run by itself
+        run: |
+          gh release view program >/dev/null 2>&1 || gh release create program --title "The scan program" --notes "One Linux file. Built from the code in this repository by the job 'Publish program'."
+          gh release upload program dist/NewsScan --clobber

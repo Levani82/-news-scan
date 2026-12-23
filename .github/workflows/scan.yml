@@ -1,12 +1,12 @@
-# The morning timetable. GitHub's own computers run the scan every day, also when your PC is off.
+# The scan as a job on GitHub's own computers. It runs when it is started, not by a clock (see below).
 name: News scan
 
 on:
-  schedule:
-    # GitHub counts in world time (UTC). 03:47 UTC is 07:47 in Tbilisi.
-    # An odd minute on purpose: at full hours GitHub's timetable is crowded and runs start late.
-    - cron: "47 3 * * *"
-  workflow_dispatch:      # adds the button "Run workflow", to start a scan by hand
+  # NO TIMETABLE HERE, on purpose. GitHub's own page says a timetabled run "can be delayed" and that
+  # "some queued jobs may be dropped". Tested on 23 Dec 2026: the run set for 03:47 UTC had not started
+  # by 05:15 UTC, with GitHub reporting no trouble. A clock that may or may not ring is treated as not
+  # working. The clock now lives outside GitHub; GitHub only runs the scan when it is asked to.
+  workflow_dispatch:      # the button "Run workflow", and the door another program can knock on
 
 permissions:
   contents: write         # the run may save the new brief into this repository, and nothing else
