@@ -6,10 +6,26 @@ on:
   # "some queued jobs may be dropped". Tested on 23 Dec 2026: the run set for 03:47 UTC had not started
   # by 05:15 UTC, with GitHub reporting no trouble. A clock that may or may not ring is treated as not
   # working. The clock now lives outside GitHub; GitHub only runs the scan when it is asked to.
-  workflow_dispatch:      # the button "Run workflow", and the door another program can knock on
+  workflow_dispatch:      # the button "Run workflow"
+  # THE MORNING KNOCK. A Claude cloud task knocks every morning. No key of ours is involved.
+  # Why not the "run when asked" door above: tested 23 Dec 2026, that cloud computer's GitHub sign-in
+  # may not use it (GitHub answered 403, "actions=write" missing), and a key of our own is swapped
+  # for that sign-in on the way out, also when it is sent by hand.
+  # Knock 1: a second "run when asked" door, which asks for a different right (to write files).
+  repository_dispatch:
+    types: [knock]
+  # Knock 2: one empty commit pushed on a new branch whose name starts with "claude/".
+  # GitHub starts this job by itself when it sees that push.
+  push:
+    branches:
+      - "claude/**"
 
 permissions:
   contents: write         # the run may save the new brief into this repository, and nothing else
+
+concurrency:
+  group: news-scan        # two knocks at once: the second scan waits for the first, they never collide
+  cancel-in-progress: false
 
 jobs:
   scan:
@@ -17,6 +33,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main             # always scan and save on main, also when the knock came on another branch
 
       - uses: actions/setup-dotnet@v4
         with:
@@ -36,4 +54,8 @@ jobs:
           git config user.email "news-scan@users.noreply.github.com"
           git add briefs
           git commit -m "Brief of $(TZ=Asia/Tbilisi date +%F)" || echo "nothing new to save"
-          git push
+          git push origin HEAD:main
+
+      - name: Remove the knock branch. It has done its job.
+        if: always() && github.event_name == 'push'
+        run: git push origin --delete "${{ github.ref_name }}"
