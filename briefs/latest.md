@@ -1,13 +1,13 @@
 # News scan: AI agents and AI coding tools
 
-Made on 2026-12-24 at 07:38 Tbilisi time by a program. No AI wrote or chose anything here. Window: the last 24 hours.
+Made on 2026-12-25 at 07:38 Tbilisi time by a program. No AI wrote or chose anything here. Window: the last 24 hours.
 
 ## How each source was read
 
-- **Hacker News**: reachable. Filtered by date and by points on the service itself: 37 stories with at least 100 points, all of them read; 12 have a subject word in the title.
-- **GitHub Trending**: reachable. The page "Trending today" holds 23 repositories, all of them read; 7 have a subject word in the name or description.
-- **GitHub, new**: reachable. Repositories created inside the window with at least 50 stars: 29 (the first 100 by stars are read); 3 have a subject word in the name or description.
-- **arXiv**: reachable. The newest 400 papers of the sections cs.AI, cs.SE, cs.CL, cs.MA were read; 108 were submitted inside the window; 58 have a subject word. arXiv has no likes or votes: the order is the count of subject words (3 for each in the title, 1 for each in the abstract), not popularity.
+- **Hacker News**: reachable. Filtered by date and by points on the service itself: 27 stories with at least 100 points, all of them read; 3 have a subject word in the title.
+- **GitHub Trending**: reachable. The page "Trending today" holds 18 repositories, all of them read; 10 have a subject word in the name or description.
+- **GitHub, new**: reachable. Repositories created inside the window with at least 50 stars: 21 (the first 100 by stars are read); 8 have a subject word in the name or description.
+- **arXiv**: reachable. The newest 400 papers of the sections cs.AI, cs.SE, cs.CL, cs.MA were read; 104 were submitted inside the window; 58 have a subject word. arXiv has no likes or votes: the order is the count of subject words (3 for each in the title, 1 for each in the abstract), not popularity.
 - **X**: not read by this program. X gives programs no free door.
 
 ## Seen in more than one source
@@ -16,39 +16,39 @@ Nothing was found in two sources by the program's three rules (a story links to 
 
 ## Hacker News: top 5 by points, with a subject word in the title
 
-1. [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) by cik: 1,590 points, 712 comments _(words: claude)_
-2. [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) by cromka: 570 points, 185 comments ([discussion](https://news.ycombinator.com/item?id=51022703)) _(words: claude)_
-3. [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) by stackghost: 485 points, 190 comments _(words: openai)_
-4. [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) by erfanzar: 312 points, 95 comments ([discussion](https://news.ycombinator.com/item?id=51022963)) _(words: llm)_
-5. [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) by seizethecheese: 286 points, 171 comments ([discussion](https://news.ycombinator.com/item?id=51030873)) _(words: opus)_
+1. [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) by zacalot: 463 points, 197 comments ([discussion](https://news.ycombinator.com/item?id=51042083)) _(words: codex, openai)_
+2. [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) by calebj0seph: 345 points, 212 comments ([discussion](https://news.ycombinator.com/item?id=51036911)) _(words: codex, openai)_
+3. [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/) by yawnxyz: 198 points, 74 comments ([discussion](https://news.ycombinator.com/item?id=51033607)) _(words: codex, openai)_
 
 ## Hacker News: the 5 biggest stories WITHOUT a subject word in the title (judge these yourself)
 
-1. [Shellvetica](https://eieio.games/shellvetica/) by samwho: 970 points, 135 comments ([discussion](https://news.ycombinator.com/item?id=51025885))
-2. [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented) by matheusmoreira: 548 points, 163 comments ([discussion](https://news.ycombinator.com/item?id=51022690))
-3. [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) by fouc: 518 points, 420 comments
-4. [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) by ma2kx: 489 points, 169 comments ([discussion](https://news.ycombinator.com/item?id=51019176))
-5. [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) by hubraumhugo: 366 points, 176 comments ([discussion](https://news.ycombinator.com/item?id=51026332))
+1. [Judge bans Meta glasses in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) by Vinnl: 1,197 points, 6 comments ([discussion](https://news.ycombinator.com/item?id=51036197))
+2. [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) by theanonymousone: 1,114 points, 681 comments ([discussion](https://news.ycombinator.com/item?id=51036170))
+3. [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) by Bluestein: 982 points, 319 comments
+4. [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) by thrtythreeforty: 718 points, 330 comments ([discussion](https://news.ycombinator.com/item?id=51033885))
+5. [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) by jacquesm: 707 points, 1,034 comments ([discussion](https://news.ycombinator.com/item?id=51036098))
 
 ## GitHub Trending: top 5 by stars gained today, with a subject word
 
-1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA): 2,957 stars gained today, 11,303 stars in all. NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. _(words: agent)_
-2. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer): 851 stars gained today, 8,780 stars in all. Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. _(words: claude, claude code, codex, cursor, opencode)_
-3. [earendil-works/pi](https://github.com/earendil-works/pi): 526 stars gained today, 129,038 stars in all. AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI _(words: agent, coding, llm)_
-4. [alibaba/open-code-review](https://github.com/alibaba/open-code-review): 414 stars gained today, 60,453 stars in all. Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,... _(words: agent, llm, openai, anthropic)_
-5. [vllm-project/vllm](https://github.com/vllm-project/vllm): 55 stars gained today, 99,448 stars in all. A high-throughput and memory-efficient inference and serving engine for LLMs _(words: llms)_
+1. [stablyai/orca](https://github.com/stablyai/orca): 3,035 stars gained today, 211,304 stars in all. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. _(words: claude, claude code, codex, grok)_
+2. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA): 1,669 stars gained today, 12,427 stars in all. NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. _(words: agent)_
+3. [pingdotgg/t3code](https://github.com/pingdotgg/t3code): 1,051 stars gained today, 111,155 stars in all. The best way to control Claude Code, Codex and more from any computer or phone _(words: claude, claude code, codex)_
+4. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer): 986 stars gained today, 10,235 stars in all. Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. _(words: claude, claude code, codex, cursor, opencode)_
+5. [google-gemini/demolab](https://github.com/google-gemini/demolab): 560 stars gained today, 9,515 stars in all. Skills, prompts, and scripts used to build and reproduce Gemini model demos _(words: gemini)_
 
 ## GitHub, created inside the window: top 5 by stars, with a subject word
 
-1. [zernio-dev/madison](https://github.com/zernio-dev/madison): 101 stars. Madison is an open source AI agent for your Google and Meta ads _(words: agent)_
-2. [atharvamhaske/viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch): 101 stars. Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion. _(words: agent)_
-3. [aminulzisan/kinetic-reel-editor](https://github.com/aminulzisan/kinetic-reel-editor): 96 stars. AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music... _(words: claude, codex, cursor, gemini)_
+1. [yetone/alma](https://github.com/yetone/alma): 1,940 stars. AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android _(words: agent, harness)_
+2. [startvoyager/project-genesis](https://github.com/startvoyager/project-genesis): 284 stars. Artificial life, digital evolution, and immersive 3D universes - built around the GPT-ADA creator architecture. _(words: gpt)_
+3. [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments): 189 stars. A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js. _(words: claude, claude code)_
+4. [Ajian-Motion/ajian-motion](https://github.com/Ajian-Motion/ajian-motion): 154 stars. Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill. _(words: codex)_
+5. [sunhalthq/vestigonhq](https://github.com/sunhalthq/vestigonhq): 151 stars. Find the wallet keys your MCP clients left behind, and check server updates before they run. _(words: mcp)_
 
 ## arXiv: top 5 by subject-word score (not popularity)
 
-1. [Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents](https://arxiv.org/abs/2612.38804) by Sriram Sundararajan and 3 others: subject-word score 12. An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actio... _(words: agents, agentic, llm, agent)_
-2. [The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses](https://arxiv.org/abs/2612.38860) by Alejandro Flores Sepúlveda, Jean-Louis Reymond: subject-word score 10. Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databas... _(words: agent, llm, coding, gpt)_
-3. [Interrogate, Then Read: Selective Observation Access for LLM Agents](https://arxiv.org/abs/2612.38798) by BHVSP Subrahmanyam and 2 others: subject-word score 9. LLM agents often read an entire tool output to make a single next- action decision, even when most of it is irrelevant. In Interrogate, Then Read (ITR), the agent first sees a handle for the observati... _(words: agents, llm, agent)_
-4. [What Makes a Good Harness for Robot-Use Agents?](https://arxiv.org/abs/2612.38661) by Hengyi Liu and 8 others: subject-word score 9. When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that cannot wait for the model's next reply. For ac... _(words: agents, harness, codex, gpt)_
-5. [Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents](https://arxiv.org/abs/2612.38589) by Yiyang Zhao and 4 others: subject-word score 9. Long-horizon LLM agents often fail not because they lack the ability to act, but because they act before the prerequisites for successful execution are satisfied. Existing outcome-based reinforcement... _(words: agents, llm, agent)_
+1. [Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection](https://arxiv.org/abs/2612.40396) by Wei Ma: subject-word score 14. LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-o... _(words: agent, llm, prompt injection, agents, harness)_
+2. [Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277) by Roman Belaire, Ramayya Krishnan: subject-word score 11. LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for e... _(words: agents, agent, llm, llms, gpt)_
+3. [Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked](https://arxiv.org/abs/2612.40708) by Yu Wang and 7 others: subject-word score 10. Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take furthe... _(words: agents, llm, agent, llms)_
+4. [A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution](https://arxiv.org/abs/2612.40763) by Han Ding and 9 others: subject-word score 9. The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent'... _(words: agent, llm, agents)_
+5. [Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](https://arxiv.org/abs/2612.40577) by Zijing Wu and 5 others: subject-word score 9. In visual control, a coding agent can build the controller rather than be the controller. Using a general-purpose coding agent as the online controller requires repeated model calls during each episod... _(words: agents, coding, agent)_
 
